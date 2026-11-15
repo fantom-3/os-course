@@ -1,0 +1,15 @@
+Iteration 1/1 (read): traversing graph-rand.bin ... OK (436905 nodes processed)
+
+ Performance counter stats for 'timeout 60s ./out/graph_traverse_mmap --no-cache 1 graph-rand.bin':
+
+             38.38 msec task-clock                                                            
+              2566      context-switches                                                      
+                 0      cpu-migrations                                                        
+              2693      page-faults                                                           
+
+       0.150780709 seconds time elapsed
+
+       0.016328000 seconds user
+       0.030484000 seconds sys
+
+
