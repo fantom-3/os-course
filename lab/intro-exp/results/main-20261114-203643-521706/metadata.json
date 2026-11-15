@@ -1,0 +1,23 @@
+{
+  "platform": "Linux-7.0.0-42-generic-aarch64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "workdir": "/home/fantom/os-labs/os-course/lab/intro-exp",
+  "N": 30,
+  "cpu": 1,
+  "iterations": 1,
+  "mode": "read",
+  "flags": [
+    "--no-cache"
+  ],
+  "cache_policy": "sync + guest drop_caches=3 before each run",
+  "order": "forward on odd rounds, reversed on even rounds",
+  "warmups_discarded": 0,
+  "automatic_outlier_removal": false,
+  "timer": "namespace(implementation='clock_gettime(CLOCK_MONOTONIC)', monotonic=True, adjustable=False, resolution=1e-09)",
+  "sha256": {
+    "out/graph_traverse": "eb40051e356cc7be0ab610f5f3bbafe1bdacba7abcbaede602191bf301728c3f",
+    "out/graph_traverse_mmap": "ac74494fbf2220480e897118ed3081543783360732fae30156222b78e2394688",
+    "graph-seq.bin": "c3b1380783a3d7235f317d41ad8c962f0f2988b678be51d9dd31d3015c38575b",
+    "graph-rand.bin": "9cbbf5a3804a000af9cb1ff4398cc68bc55358b8972cc67bd93aa4d9129dc752"
+  }
+}
